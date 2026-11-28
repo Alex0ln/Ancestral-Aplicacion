@@ -1,0 +1,47 @@
+LICENCIA DE USO EDUCATIVO NO COMERCIAL — ANCESTRAL
+Copyright (c) 2026 Harold Arce (Alex0ln). Todos los derechos reservados.
+
+Ancestral es un proyecto de investigación formativa presentado en los encuentros
+de Semilleros de Investigación de RedCOLSI. El proyecto sigue en desarrollo.
+
+El código fuente, la base de datos de plantas (data/plantas.json), los textos,
+las ilustraciones, los diseños, el logotipo y demás contenidos de este
+repositorio (en adelante, "el Proyecto") se publican únicamente para que puedan
+ser consultados con fines educativos y de evaluación académica.
+
+1. LO QUE SE PERMITE
+   a) Ver, leer y estudiar el Proyecto para aprender.
+   b) Descargarlo y ejecutarlo en un equipo propio, de forma privada, para
+      estudiarlo o para evaluarlo dentro de un proceso académico.
+   c) Citar o mencionar el Proyecto en trabajos académicos, siempre indicando
+      el nombre del autor, el nombre "Ancestral" y el enlace a este repositorio.
+
+2. LO QUE NO SE PERMITE sin autorización previa y por escrito del autor
+   a) Usar el Proyecto, total o parcialmente, con fines comerciales o para
+      obtener cualquier tipo de beneficio económico.
+   b) Copiar, redistribuir, publicar o volver a subir el Proyecto, o partes de
+      él, en otros repositorios, sitios web o plataformas.
+   c) Publicar la aplicación, o una versión modificada, en tiendas de
+      aplicaciones (Google Play, App Store u otras).
+   d) Presentar el Proyecto, o un trabajo derivado de él, como propio en
+      concursos, ferias, semilleros, clases o cualquier otra evaluación.
+   e) Extraer la base de datos de plantas, los textos o las imágenes para
+      usarlos en otros productos, servicios o conjuntos de datos, incluido el
+      entrenamiento de modelos de inteligencia artificial.
+   f) Quitar o modificar los avisos de autoría y de esta licencia.
+
+3. CONTENIDO DE TERCEROS
+   Las bibliotecas de código abierto que usa el Proyecto mantienen sus propias
+   licencias. Las fotografías o materiales de terceros que se incluyan siguen
+   perteneciendo a sus respectivos autores.
+
+4. AVISO DE SALUD
+   La información sobre plantas medicinales tiene un propósito educativo y de
+   preservación del conocimiento tradicional. No es un consejo médico ni
+   reemplaza la consulta con un profesional de la salud.
+
+5. SIN GARANTÍA
+   El Proyecto se entrega "tal cual", sin garantías de ningún tipo. El autor no
+   es responsable de los daños que pudieran derivarse de su uso.
+
+Para solicitar permisos o colaborar, contacta al autor a través de GitHub.

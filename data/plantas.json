@@ -1,0 +1,477 @@
+[
+  {
+    "id": "planta-06-matarrat-n",
+    "excel_row": 6,
+    "nombre_comun": "Matarratón",
+    "nombre_cientifico": "Gliricidia sepium",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Bajar fiebre (especialmente en niños) y brotes en la piel.",
+    "preparacion_sugerida": "Baño: Macerar las hojas en agua fría y bañar al paciente. No se debe ingerir sin supervisión.",
+    "fotos": [
+      "images/06-matarrat-n-1.png",
+      "images/06-matarrat-n-2.png"
+    ],
+    "texto_busqueda": "Matarratón Gliricidia sepium Fresca Bajar fiebre (especialmente en niños) y brotes en la piel. Baño: Macerar las hojas en agua fría y bañar al paciente. No se debe ingerir sin supervisión."
+  },
+  {
+    "id": "planta-07-santa-mar-a",
+    "excel_row": 7,
+    "nombre_comun": "Santa María",
+    "nombre_cientifico": "Piper peltatum",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Antiinflamatorio, dolores menstruales y golpes.",
+    "preparacion_sugerida": "Emplasto: Calentar la hoja entera y colocarla sobre la zona afectada con un poco de manteca de cacao.",
+    "fotos": [
+      "images/07-santa-mar-a-1.png",
+      "images/07-santa-mar-a-2.png"
+    ],
+    "texto_busqueda": "Santa María Piper peltatum Fresca Antiinflamatorio, dolores menstruales y golpes. Emplasto: Calentar la hoja entera y colocarla sobre la zona afectada con un poco de manteca de cacao."
+  },
+  {
+    "id": "planta-08-gavilana",
+    "excel_row": 8,
+    "nombre_comun": "Gavilana",
+    "nombre_cientifico": "Neurolaena lobata",
+    "categoria_tradicional": "Amarga/Caliente",
+    "usos_principales": "Parásitos intestinales y fiebres palúdicas (malaria).",
+    "preparacion_sugerida": "Infusión: Hervir una pequeña cantidad de hojas. El sabor es extremadamente amargo.",
+    "fotos": [
+      "images/08-gavilana-1.png",
+      "images/08-gavilana-2.png"
+    ],
+    "texto_busqueda": "Gavilana Neurolaena lobata Amarga/Caliente Parásitos intestinales y fiebres palúdicas (malaria). Infusión: Hervir una pequeña cantidad de hojas. El sabor es extremadamente amargo."
+  },
+  {
+    "id": "planta-09-albahaca-negra",
+    "excel_row": 9,
+    "nombre_comun": "Albahaca Negra",
+    "nombre_cientifico": "Ocimum basilicum",
+    "categoria_tradicional": "Dulce/Fresca",
+    "usos_principales": "Cólicos estomacales y \"limpias\" espirituales.",
+    "preparacion_sugerida": "Té: Infusión de 3 hojas por taza de agua para el estómago.",
+    "fotos": [
+      "images/09-albahaca-negra-1.png",
+      "images/09-albahaca-negra-2.png"
+    ],
+    "texto_busqueda": "Albahaca Negra Ocimum basilicum Dulce/Fresca Cólicos estomacales y \"limpias\" espirituales. Té: Infusión de 3 hojas por taza de agua para el estómago."
+  },
+  {
+    "id": "planta-10-anam",
+    "excel_row": 10,
+    "nombre_comun": "Anamú",
+    "nombre_cientifico": "Petiveria alliacea",
+    "categoria_tradicional": "Fuerte/Caliente",
+    "usos_principales": "Fortalecer el sistema inmune y tratar quistes.",
+    "preparacion_sugerida": "Decocción: Hervir la raíz o las hojas. Se usa con mucha precaución por su fuerte olor a ajo y toxicidad en exceso.",
+    "fotos": [
+      "images/10-anam-1.png",
+      "images/10-anam-2.png"
+    ],
+    "texto_busqueda": "Anamú Petiveria alliacea Fuerte/Caliente Fortalecer el sistema inmune y tratar quistes. Decocción: Hervir la raíz o las hojas. Se usa con mucha precaución por su fuerte olor a ajo y toxicidad en exceso."
+  },
+  {
+    "id": "planta-11-sauco",
+    "excel_row": 11,
+    "nombre_comun": "Sauco",
+    "nombre_cientifico": "Sambucus nigra",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Afecciones respiratorias, tos y asma.",
+    "preparacion_sugerida": "Jarabe: Se cocinan las flores con panela hasta obtener una consistencia espesa.",
+    "fotos": [
+      "images/11-sauco-1.png",
+      "images/11-sauco-2.png"
+    ],
+    "texto_busqueda": "Sauco Sambucus nigra Fresca Afecciones respiratorias, tos y asma. Jarabe: Se cocinan las flores con panela hasta obtener una consistencia espesa."
+  },
+  {
+    "id": "planta-12-hoja-de-la-virgen-hierba-de-la-virgen",
+    "excel_row": 12,
+    "nombre_comun": "Hoja de la Virgen / Hierba de la Virgen",
+    "nombre_cientifico": "Hyptis verticillata",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Dolores de estómago y usos tradicionales asociados al parto.",
+    "preparacion_sugerida": "Infusión: se preparan las hojas en agua caliente. Baños o pringues: tradicionalmente se utilizan las hojas calentadas dentro de prácticas de medicina tradicional y atención del parto.",
+    "fotos": [
+      "images/12-hoja-de-la-virgen-hierba-de-la-virgen-1.png",
+      "images/12-hoja-de-la-virgen-hierba-de-la-virgen-2.png"
+    ],
+    "texto_busqueda": "Hoja de la Virgen / Hierba de la Virgen Hyptis verticillata Fresca Dolores de estómago y usos tradicionales asociados al parto. Infusión: se preparan las hojas en agua caliente. Baños o pringues: tradicionalmente se utilizan las hojas calentadas dentro de prácticas de medicina tradicional y atención del parto."
+  },
+  {
+    "id": "planta-13-escubilla-escoba",
+    "excel_row": 13,
+    "nombre_comun": "Escubilla / Escoba",
+    "nombre_cientifico": "Iresine herbstii Hook.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Afecciones tradicionalmente asociadas con los riñones.",
+    "preparacion_sugerida": "Bebedizo: se prepara la planta fresca en agua caliente y se consume tradicionalmente como bebida.",
+    "fotos": [
+      "images/13-escubilla-escoba-1.png"
+    ],
+    "texto_busqueda": "Escubilla / Escoba Iresine herbstii Hook. Fresca Afecciones tradicionalmente asociadas con los riñones. Bebedizo: se prepara la planta fresca en agua caliente y se consume tradicionalmente como bebida."
+  },
+  {
+    "id": "planta-14-bostoncillo-pipilongo",
+    "excel_row": 14,
+    "nombre_comun": "Bostoncillo / Pipilongo",
+    "nombre_cientifico": "Wedelia trilobata (L.) Hitchc.",
+    "categoria_tradicional": "Dulce / Fresca",
+    "usos_principales": "Problemas del hígado, incluyendo usos tradicionales relacionados con la cirrosis; también se emplea para heridas e inflamaciones.",
+    "preparacion_sugerida": "Infusión: se preparan las hojas en agua caliente. Cataplasma: las hojas frescas se machacan y se colocan sobre la zona de interés.",
+    "fotos": [
+      "images/14-bostoncillo-pipilongo-1.png"
+    ],
+    "texto_busqueda": "Bostoncillo / Pipilongo Wedelia trilobata (L.) Hitchc. Dulce / Fresca Problemas del hígado, incluyendo usos tradicionales relacionados con la cirrosis; también se emplea para heridas e inflamaciones. Infusión: se preparan las hojas en agua caliente. Cataplasma: las hojas frescas se machacan y se colocan sobre la zona de interés."
+  },
+  {
+    "id": "planta-15-moradita",
+    "excel_row": 15,
+    "nombre_comun": "Moradita",
+    "nombre_cientifico": "Oxalis hedysaroides Kunth",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Tradicionalmente utilizada contra el mal de ojo y dentro de prácticas de medicina espiritual.",
+    "preparacion_sugerida": "Uso ritual: se incorpora la planta en baños o limpias tradicionales realizadas dentro del contexto de los saberes ancestrales.",
+    "fotos": [
+      "images/15-moradita-1.png"
+    ],
+    "texto_busqueda": "Moradita Oxalis hedysaroides Kunth Fresca Tradicionalmente utilizada contra el mal de ojo y dentro de prácticas de medicina espiritual. Uso ritual: se incorpora la planta en baños o limpias tradicionales realizadas dentro del contexto de los saberes ancestrales."
+  },
+  {
+    "id": "planta-16-pipilongo",
+    "excel_row": 16,
+    "nombre_comun": "Pipilongo",
+    "nombre_cientifico": "Piper tuberculatum Jacq.",
+    "categoria_tradicional": "Fuerte / Caliente",
+    "usos_principales": "Uso tradicional como afrodisíaco, para prácticas de “amarramiento” y para molestias gastrointestinales.",
+    "preparacion_sugerida": "Infusión: se preparan partes de la planta en agua caliente. Uso culinario: tradicionalmente puede emplearse como condimento en preparaciones de pescado y otros alimentos.",
+    "fotos": [
+      "images/16-pipilongo-1.png"
+    ],
+    "texto_busqueda": "Pipilongo Piper tuberculatum Jacq. Fuerte / Caliente Uso tradicional como afrodisíaco, para prácticas de “amarramiento” y para molestias gastrointestinales. Infusión: se preparan partes de la planta en agua caliente. Uso culinario: tradicionalmente puede emplearse como condimento en preparaciones de pescado y otros alimentos."
+  },
+  {
+    "id": "planta-17-descancel-escancel",
+    "excel_row": 17,
+    "nombre_comun": "Descancel / Escancel",
+    "nombre_cientifico": "Solanum torvum Sw.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Usos tradicionales de protección y medicina popular",
+    "preparacion_sugerida": "Se prepara tradicionalmente con material vegetal fresco o mediante infusión.",
+    "fotos": [
+      "images/17-descancel-escancel-1.png"
+    ],
+    "texto_busqueda": "Descancel / Escancel Solanum torvum Sw. Fresca Usos tradicionales de protección y medicina popular Se prepara tradicionalmente con material vegetal fresco o mediante infusión."
+  },
+  {
+    "id": "planta-18-achiote-bija",
+    "excel_row": 18,
+    "nombre_comun": "Achiote / Bija",
+    "nombre_cientifico": "Bixa orellana L.",
+    "categoria_tradicional": "Cálida",
+    "usos_principales": "Inflamaciones, afecciones de la piel y usos tradicionales",
+    "preparacion_sugerida": "Se utilizan semillas y hojas en preparaciones tradicionales.",
+    "fotos": [
+      "images/18-achiote-bija-1.png"
+    ],
+    "texto_busqueda": "Achiote / Bija Bixa orellana L. Cálida Inflamaciones, afecciones de la piel y usos tradicionales Se utilizan semillas y hojas en preparaciones tradicionales."
+  },
+  {
+    "id": "planta-19-anam",
+    "excel_row": 19,
+    "nombre_comun": "Anamú",
+    "nombre_cientifico": "Petiveria alliacea L.",
+    "categoria_tradicional": "Fuerte / caliente",
+    "usos_principales": "Dolores, inflamaciones y malestares generales",
+    "preparacion_sugerida": "Las hojas se utilizan en bebidas calientes o preparaciones para baños.",
+    "fotos": [
+      "images/19-anam-1.png"
+    ],
+    "texto_busqueda": "Anamú Petiveria alliacea L. Fuerte / caliente Dolores, inflamaciones y malestares generales Las hojas se utilizan en bebidas calientes o preparaciones para baños."
+  },
+  {
+    "id": "planta-20-amansa-todo-amansa-guapos",
+    "excel_row": 20,
+    "nombre_comun": "Amansa todo / Amansa guapos",
+    "nombre_cientifico": "Justicia pectoralis Jacq.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Dolores, malestares y prácticas tradicionales",
+    "preparacion_sugerida": "Se utilizan principalmente las hojas en preparaciones acuosas.",
+    "fotos": [
+      "images/20-amansa-todo-amansa-guapos-1.png"
+    ],
+    "texto_busqueda": "Amansa todo / Amansa guapos Justicia pectoralis Jacq. Fresca Dolores, malestares y prácticas tradicionales Se utilizan principalmente las hojas en preparaciones acuosas."
+  },
+  {
+    "id": "planta-21-hierbabuena",
+    "excel_row": 21,
+    "nombre_comun": "Hierbabuena",
+    "nombre_cientifico": "Mentha spp.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Dolores de estómago, gases y malestar digestivo",
+    "preparacion_sugerida": "Las hojas frescas se agregan a agua caliente y se dejan reposar.",
+    "fotos": [
+      "images/21-hierbabuena-1.png"
+    ],
+    "texto_busqueda": "Hierbabuena Mentha spp. Fresca Dolores de estómago, gases y malestar digestivo Las hojas frescas se agregan a agua caliente y se dejan reposar."
+  },
+  {
+    "id": "planta-22-hierba-de-ad-n",
+    "excel_row": 22,
+    "nombre_comun": "Hierba de Adán",
+    "nombre_cientifico": "Ruellia spp.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Usos medicinales tradicionales",
+    "preparacion_sugerida": "Se emplean principalmente hojas en preparaciones tradicionales.",
+    "fotos": [
+      "images/22-hierba-de-ad-n-1.png"
+    ],
+    "texto_busqueda": "Hierba de Adán Ruellia spp. Fresca Usos medicinales tradicionales Se emplean principalmente hojas en preparaciones tradicionales."
+  },
+  {
+    "id": "planta-23-hierba-de-chivo",
+    "excel_row": 23,
+    "nombre_comun": "Hierba de chivo",
+    "nombre_cientifico": "Ageratum conyzoides / especie local",
+    "categoria_tradicional": "Amarga",
+    "usos_principales": "Malestares digestivos y usos tradicionales",
+    "preparacion_sugerida": "Las partes aéreas se preparan en agua caliente.",
+    "fotos": [
+      "images/23-hierba-de-chivo-1.png"
+    ],
+    "texto_busqueda": "Hierba de chivo Ageratum conyzoides / especie local Amarga Malestares digestivos y usos tradicionales Las partes aéreas se preparan en agua caliente."
+  },
+  {
+    "id": "planta-24-hierba-de-hormiga",
+    "excel_row": 24,
+    "nombre_comun": "Hierba de hormiga",
+    "nombre_cientifico": "Euphorbia hirta L.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Malestares digestivos y afecciones tradicionales",
+    "preparacion_sugerida": "Se prepara tradicionalmente con partes aéreas de la planta.",
+    "fotos": [
+      "images/24-hierba-de-hormiga-1.png"
+    ],
+    "texto_busqueda": "Hierba de hormiga Euphorbia hirta L. Fresca Malestares digestivos y afecciones tradicionales Se prepara tradicionalmente con partes aéreas de la planta."
+  },
+  {
+    "id": "planta-25-hierba-de-sapo",
+    "excel_row": 25,
+    "nombre_comun": "Hierba de sapo",
+    "nombre_cientifico": "Eryngium foetidum L.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Malestares digestivos y usos tradicionales",
+    "preparacion_sugerida": "Se utiliza en bebidas tradicionales y como planta aromática.",
+    "fotos": [
+      "images/25-hierba-de-sapo-1.png"
+    ],
+    "texto_busqueda": "Hierba de sapo Eryngium foetidum L. Fresca Malestares digestivos y usos tradicionales Se utiliza en bebidas tradicionales y como planta aromática."
+  },
+  {
+    "id": "planta-26-jengibre",
+    "excel_row": 26,
+    "nombre_comun": "Jengibre",
+    "nombre_cientifico": "Zingiber officinale Roscoe",
+    "categoria_tradicional": "Caliente",
+    "usos_principales": "Resfriados, tos, molestias digestivas y dolores",
+    "preparacion_sugerida": "Se corta el rizoma y se hierve o se agrega a agua caliente.",
+    "fotos": [
+      "images/26-jengibre-1.png"
+    ],
+    "texto_busqueda": "Jengibre Zingiber officinale Roscoe Caliente Resfriados, tos, molestias digestivas y dolores Se corta el rizoma y se hierve o se agrega a agua caliente."
+  },
+  {
+    "id": "planta-27-limoncillo-hierba-lim-n",
+    "excel_row": 27,
+    "nombre_comun": "Limoncillo / Hierba limón",
+    "nombre_cientifico": "Cymbopogon citratus (DC.)",
+    "categoria_tradicional": "Fresca / aromática",
+    "usos_principales": "Resfriados, fiebre, nervios y malestar general",
+    "preparacion_sugerida": "Se utilizan las hojas en agua caliente y se deja reposar.",
+    "fotos": [
+      "images/27-limoncillo-hierba-lim-n-1.png"
+    ],
+    "texto_busqueda": "Limoncillo / Hierba limón Cymbopogon citratus (DC.) Fresca / aromática Resfriados, fiebre, nervios y malestar general Se utilizan las hojas en agua caliente y se deja reposar."
+  },
+  {
+    "id": "planta-28-or-gano",
+    "excel_row": 28,
+    "nombre_comun": "Orégano",
+    "nombre_cientifico": "Origanum vulgare L.",
+    "categoria_tradicional": "Caliente",
+    "usos_principales": "Problemas digestivos, resfriados y dolores",
+    "preparacion_sugerida": "Las hojas se preparan en infusión o se utilizan como condimento.",
+    "fotos": [
+      "images/28-or-gano-1.png"
+    ],
+    "texto_busqueda": "Orégano Origanum vulgare L. Caliente Problemas digestivos, resfriados y dolores Las hojas se preparan en infusión o se utilizan como condimento."
+  },
+  {
+    "id": "planta-29-verbena-morada",
+    "excel_row": 29,
+    "nombre_comun": "Verbena morada",
+    "nombre_cientifico": "Stachytarpheta cayennensis (Rich.) Vahl",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Fiebre, inflamaciones y malestares tradicionales",
+    "preparacion_sugerida": "Se emplean hojas y partes aéreas en preparaciones acuosas.",
+    "fotos": [
+      "images/29-verbena-morada-1.png"
+    ],
+    "texto_busqueda": "Verbena morada Stachytarpheta cayennensis (Rich.) Vahl Fresca Fiebre, inflamaciones y malestares tradicionales Se emplean hojas y partes aéreas en preparaciones acuosas."
+  },
+  {
+    "id": "planta-30-verdolaga",
+    "excel_row": 30,
+    "nombre_comun": "Verdolaga",
+    "nombre_cientifico": "Portulaca oleracea L.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Inflamaciones y problemas digestivos",
+    "preparacion_sugerida": "Se puede consumir como alimento y utilizar en preparaciones tradicionales.",
+    "fotos": [
+      "images/30-verdolaga-1.png"
+    ],
+    "texto_busqueda": "Verdolaga Portulaca oleracea L. Fresca Inflamaciones y problemas digestivos Se puede consumir como alimento y utilizar en preparaciones tradicionales."
+  },
+  {
+    "id": "planta-31-yarumo",
+    "excel_row": 31,
+    "nombre_comun": "Yarumo",
+    "nombre_cientifico": "Cecropia spp.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Problemas respiratorios y usos tradicionales",
+    "preparacion_sugerida": "Se utilizan principalmente hojas en preparaciones tradicionales.",
+    "fotos": [
+      "images/31-yarumo-1.png"
+    ],
+    "texto_busqueda": "Yarumo Cecropia spp. Fresca Problemas respiratorios y usos tradicionales Se utilizan principalmente hojas en preparaciones tradicionales."
+  },
+  {
+    "id": "planta-32-zaragoza",
+    "excel_row": 32,
+    "nombre_comun": "Zaragoza",
+    "nombre_cientifico": "Aristolochia spp",
+    "categoria_tradicional": "Fuerte",
+    "usos_principales": "Usos tradicionales contra mordeduras, dolores y otros males",
+    "preparacion_sugerida": "Su utilización pertenece principalmente al conocimiento de medicina tradicional local.",
+    "fotos": [
+      "images/32-zaragoza-1.png"
+    ],
+    "texto_busqueda": "Zaragoza Aristolochia spp Fuerte Usos tradicionales contra mordeduras, dolores y otros males Su utilización pertenece principalmente al conocimiento de medicina tradicional local."
+  },
+  {
+    "id": "planta-33-malvarrosa-papo-resucito",
+    "excel_row": 33,
+    "nombre_comun": "Malvarrosa / Papo / Resucito",
+    "nombre_cientifico": "Hibiscus rosa-sinensis L.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Inflamaciones y usos tradicionales",
+    "preparacion_sugerida": "Se utilizan flores y hojas en preparaciones acuosas o externas.",
+    "fotos": [
+      "images/33-malvarrosa-papo-resucito-1.png"
+    ],
+    "texto_busqueda": "Malvarrosa / Papo / Resucito Hibiscus rosa-sinensis L. Fresca Inflamaciones y usos tradicionales Se utilizan flores y hojas en preparaciones acuosas o externas."
+  },
+  {
+    "id": "planta-34-guayabo",
+    "excel_row": 34,
+    "nombre_comun": "Guayabo",
+    "nombre_cientifico": "Psidium guajava L.",
+    "categoria_tradicional": "Astringente",
+    "usos_principales": "Diarrea y molestias digestivas",
+    "preparacion_sugerida": "Se utilizan principalmente las hojas, preparadas en agua caliente.",
+    "fotos": [
+      "images/34-guayabo-1.png"
+    ],
+    "texto_busqueda": "Guayabo Psidium guajava L. Astringente Diarrea y molestias digestivas Se utilizan principalmente las hojas, preparadas en agua caliente."
+  },
+  {
+    "id": "planta-35-guamo",
+    "excel_row": 35,
+    "nombre_comun": "Guamo",
+    "nombre_cientifico": "Inga spp.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Usos tradicionales para afecciones de la piel y malestares",
+    "preparacion_sugerida": "Se emplean hojas y otras partes según el conocimiento local.",
+    "fotos": [
+      "images/35-guamo-1.png"
+    ],
+    "texto_busqueda": "Guamo Inga spp. Fresca Usos tradicionales para afecciones de la piel y malestares Se emplean hojas y otras partes según el conocimiento local."
+  },
+  {
+    "id": "planta-36-nacedero",
+    "excel_row": 36,
+    "nombre_comun": "Nacedero",
+    "nombre_cientifico": "Trichanthera",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Usos tradicionales para inflamaciones y problemas de la piel",
+    "preparacion_sugerida": "Se emplean hojas en baños y preparaciones tradicionales.",
+    "fotos": [
+      "images/36-nacedero-1.png"
+    ],
+    "texto_busqueda": "Nacedero Trichanthera Fresca Usos tradicionales para inflamaciones y problemas de la piel Se emplean hojas en baños y preparaciones tradicionales."
+  },
+  {
+    "id": "planta-37-lulo",
+    "excel_row": 37,
+    "nombre_comun": "Lulo",
+    "nombre_cientifico": "Solanum quitoense Lam.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Fiebre y malestares generales",
+    "preparacion_sugerida": "El fruto se consume principalmente como alimento y bebida.",
+    "fotos": [
+      "images/37-lulo-1.png"
+    ],
+    "texto_busqueda": "Lulo Solanum quitoense Lam. Fresca Fiebre y malestares generales El fruto se consume principalmente como alimento y bebida."
+  },
+  {
+    "id": "planta-38-azafr-n-c-rcuma",
+    "excel_row": 38,
+    "nombre_comun": "Azafrán / Cúrcuma",
+    "nombre_cientifico": "Curcuma longa L.",
+    "categoria_tradicional": "Caliente",
+    "usos_principales": "Inflamaciones, dolores y problemas digestivos",
+    "preparacion_sugerida": "El rizoma se utiliza fresco o seco en bebidas y preparaciones culinarias.",
+    "fotos": [
+      "images/38-azafr-n-c-rcuma-1.png"
+    ],
+    "texto_busqueda": "Azafrán / Cúrcuma Curcuma longa L. Caliente Inflamaciones, dolores y problemas digestivos El rizoma se utiliza fresco o seco en bebidas y preparaciones culinarias."
+  },
+  {
+    "id": "planta-39-ajo",
+    "excel_row": 39,
+    "nombre_comun": "Ajo",
+    "nombre_cientifico": "Allium sativum L.",
+    "categoria_tradicional": "Caliente",
+    "usos_principales": "Resfriados, problemas respiratorios y digestivos",
+    "preparacion_sugerida": "Se utiliza principalmente el bulbo fresco en alimentos y preparaciones tradicionales.",
+    "fotos": [
+      "images/39-ajo-1.png"
+    ],
+    "texto_busqueda": "Ajo Allium sativum L. Caliente Resfriados, problemas respiratorios y digestivos Se utiliza principalmente el bulbo fresco en alimentos y preparaciones tradicionales."
+  },
+  {
+    "id": "planta-40-celedonia",
+    "excel_row": 40,
+    "nombre_comun": "Celedonia",
+    "nombre_cientifico": "Chelidonium majus",
+    "categoria_tradicional": "Fuerte",
+    "usos_principales": "Usos tradicionales externos",
+    "preparacion_sugerida": "Se emplea tradicionalmente en preparados externos; la identificación local debe conservarse.",
+    "fotos": [
+      "images/40-celedonia-1.png"
+    ],
+    "texto_busqueda": "Celedonia Chelidonium majus Fuerte Usos tradicionales externos Se emplea tradicionalmente en preparados externos; la identificación local debe conservarse."
+  },
+  {
+    "id": "planta-41-heliotropo",
+    "excel_row": 41,
+    "nombre_comun": "Heliotropo",
+    "nombre_cientifico": "Heliotropium spp.",
+    "categoria_tradicional": "Fresca",
+    "usos_principales": "Usos tradicionales para afecciones de la piel",
+    "preparacion_sugerida": "Se emplean partes de la planta según la práctica tradicional local.",
+    "fotos": [
+      "images/41-heliotropo-1.png"
+    ],
+    "texto_busqueda": "Heliotropo Heliotropium spp. Fresca Usos tradicionales para afecciones de la piel Se emplean partes de la planta según la práctica tradicional local."
+  }
+]
